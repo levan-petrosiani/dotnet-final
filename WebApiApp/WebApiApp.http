@@ -1,0 +1,24 @@
+GET http://localhost:5160/api/inventory
+
+###
+GET http://localhost:5160/api/inventory/1
+
+###
+POST http://localhost:5160/api/inventory
+Content-Type: application/json
+
+{
+    "name": "Grapes",
+    "price": 10,
+    "stock": 20,
+    "supplierId": 1
+}
+
+###
+GET http://localhost:5160/api/inventory/above-price/6
+
+###
+GET http://localhost:5160/api/inventory/search?name=app
+
+###
+GET http://localhost:5160/api/inventory/by-supplier/1

@@ -1,0 +1,17 @@
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Services.deps.json
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Services.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Services.pdb
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Data.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Domain.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Data.pdb
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/bin/Debug/net10.0/Domain.pdb
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.csproj.AssemblyReference.cache
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.GeneratedMSBuildEditorConfig.editorconfig
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.AssemblyInfoInputs.cache
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.AssemblyInfo.cs
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.csproj.CoreCompileInputs.cache
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.csproj.Up2Date
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/refint/Services.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/Services.pdb
+/Users/levanpetrosian/Downloads/WebApiSolution/Services/obj/Debug/net10.0/ref/Services.dll

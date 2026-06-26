@@ -1,0 +1,11 @@
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/bin/Debug/net10.0/Domain.deps.json
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/bin/Debug/net10.0/Domain.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/bin/Debug/net10.0/Domain.pdb
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/Domain.AssemblyInfoInputs.cache
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/Domain.AssemblyInfo.cs
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/Domain.csproj.CoreCompileInputs.cache
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/Domain.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/refint/Domain.dll
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/Domain.pdb
+/Users/levanpetrosian/Downloads/WebApiSolution/Domain/obj/Debug/net10.0/ref/Domain.dll
